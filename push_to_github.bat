@@ -23,10 +23,10 @@ git remote remove origin >nul 2>&1
 echo Adding remote: https://github.com/PrototypeSpider/Automata-Platform.git
 git remote add origin https://github.com/PrototypeSpider/Automata-Platform.git
 
-:: Push
-echo ⬆️ Pushing to GitHub...
-echo (You may be prompted for credentials in a popup window)
-git push -u origin main
+:: Push (Force push for initial release to overwrite GitHub boilerplates)
+echo ⬆️ Pushing to GitHub (Force mode)...
+echo (You may be prompted for credentials)
+git push -f -u origin main
 
 echo.
 if %ERRORLEVEL% EQU 0 (
